@@ -33,7 +33,7 @@ DBMS
 -- INSERT INTO
 --   friends (name, age, village)
 -- VALUES
---   ("gopi", 21, "Tallagokavaram"),
+--   ("Lalithyaa", 20, "Tallagokavaram"),
 --   ("iswar", 20, "Polavaram"),
 --   ("srinivas", 20, "Tadepalligudem");
 -- //update
@@ -137,7 +137,7 @@ ORDER BY
 LIMIT 5 
 OFFSET 6;
 
-------------------In SQLite, OFFSET clause should be used after theLIMITclause.
+------------------In SQLite, OFFSET clause should be used after the LIMIT clause.
 				  Default OFFSET value is 0.
 				  In PostgreSQL, the OFFSET clause can be used with or without the LIMIT clause.-------
 				  
@@ -149,7 +149,7 @@ SELECT
 FROM
   player_match_details;
   
-.we can use aggregats functions are commonly used in select,having but not in where
+.we can use aggregate functions are commonly used in select,having but not in where
 ..WHERE filters rows before grouping
 ..HAVING filters groups after aggregation.
 
@@ -697,7 +697,7 @@ HAVING
 			WHERE course.instructor_id = 102;
 		
 		--Using joins with other clauses
-			---We can applyWHERE,ORDER BY,HAVING,GROUP BY,LIMIT,OFFSETand other clauses 
+			---We can apply WHERE,ORDER BY,HAVING,GROUP BY,LIMIT,OFFSETand other clauses 
 			(which are used for retrieving data tables) on the temporary joined table as well.
 		
 			---SELECT student.full_name
